@@ -1,0 +1,30 @@
+TYPES OF VARIABLE
+''' Class variable
+class mobile:
+    charge = "C-types"
+    def __init__(self,brand,price):
+        self.brand = brand
+        self.price = price
+        
+    def display(self):
+        print(self.brand)
+        print(self.price)
+        print(self.charge)
+        
+sam = mobile("sam","100000")
+sam.display()'''
+
+''' inistance variable
+class mobile:
+    
+    def __init__(self,brand,price,charge):
+        self.brand = brand
+        self.price = price
+        self.charge = charge
+    def display(self):
+        print(self.brand)
+        print(self.price)
+        print(self.charge)
+        
+sam = mobile("sam","100000","C-types")
+sam.display()'''
